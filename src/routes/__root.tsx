@@ -60,7 +60,7 @@ export const Route = createRootRoute({
         {
           name: 'keywords',
           content:
-            'retro games online, play GBA games online, NES games online, SNES games online, PS1 games online, N64 games online, Sega Genesis games, arcade games online, browser emulator games, no download games',
+            'RetroPlay, retro games online, play GBA games online, NES games online, SNES games online, PS1 games online, N64 games online, Sega Genesis games, arcade games online, browser emulator games, no download games',
         },
         {
           property: 'og:title',

@@ -25,7 +25,7 @@ export const zhCnMessages = {
       '直接在浏览器里游玩经典复古游戏，无需下载。覆盖掌机、主机、街机与更多平台。',
   },
   deals: {
-    seoTitle: 'Steam 游戏折扣与历史最低价 | GGEMU',
+    seoTitle: 'Steam 游戏折扣与历史最低价 | RetroPlay',
     title: '热门游戏折扣',
     description:
       '发现 Steam 当前精选折扣，查看游戏现价、折扣比例与历史最低价，找到值得入手的特价游戏。',
@@ -43,7 +43,7 @@ export const zhCnMessages = {
     historicalLowNow: '历史最低',
     viewDetails: '查看游戏详情',
     backToDeals: '返回游戏折扣',
-    detailSeoTitle: '{name} Steam 折扣、现价与历史最低 | GGEMU',
+    detailSeoTitle: '{name} Steam 折扣、现价与历史最低 | RetroPlay',
     detailSeoDescription:
       '{name} Steam 现价 {price}，优惠 {discount}%，历史最低 {historicalLow}。查看游戏介绍、截图、发行商与支持平台。',
     overview: '游戏简介',
@@ -92,11 +92,11 @@ export const zhCnMessages = {
     blogPostFallback: '博客文章',
   },
   homeSeo: {
-    title: '在线玩经典复古游戏 | GBA、NES、SNES、PS1、N64 免下载',
+    title: 'RetroPlay 复古游戏厅 | 在线玩 GBA、NES、SNES、PS1 经典游戏免下载',
     description:
-      '在浏览器里直接游玩 GBA、NES、SNES、PS1、N64、Sega Genesis、街机等经典复古游戏，无需下载。',
+      '在 RetroPlay 复古游戏厅里免费直接游玩上千款 GBA、NES、SNES、PS1、N64、Sega、街机等经典复古游戏，无需下载。',
     keywords:
-      '在线复古游戏, GBA 在线游戏, NES 在线游戏, SNES 在线游戏, PS1 在线游戏, N64 在线游戏, 街机游戏, 浏览器游戏, 免下载游戏',
+      'RetroPlay, 复古游戏厅, 在线复古游戏, GBA 在线游戏, NES 在线游戏, SNES 在线游戏, PS1 在线游戏, N64 在线游戏, 街机游戏, 浏览器游戏, 免下载游戏',
   },
   detail: {
     home: '游戏库',

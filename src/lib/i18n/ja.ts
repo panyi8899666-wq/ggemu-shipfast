@@ -25,7 +25,7 @@ export const jaMessages = {
       'クラシックなレトロゲームをブラウザーでそのままプレイ。ダウンロードは不要です。',
   },
   deals: {
-    seoTitle: 'Steam ゲームセールと過去最安値 | GGEMU',
+    seoTitle: 'Steam ゲームセールと過去最安値 | RetroPlay',
     title: '人気ゲームセール',
     description:
       'Steam の注目ゲームセール、現在価格、割引率、過去最安値を確認できます。',
@@ -43,7 +43,7 @@ export const jaMessages = {
     historicalLowNow: '現在価格が過去最安値',
     viewDetails: 'ゲーム詳細を見る',
     backToDeals: 'ゲームセールに戻る',
-    detailSeoTitle: '{name} の Steam セール・現在価格・過去最安値 | GGEMU',
+    detailSeoTitle: '{name} の Steam セール・現在価格・過去最安値 | RetroPlay',
     detailSeoDescription:
       '{name} の Steam 現在価格は {price}、割引率は {discount}%、過去最安値は {historicalLow}。スクリーンショット、販売元、対応環境も確認できます。',
     overview: 'ゲーム概要',
