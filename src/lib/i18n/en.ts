@@ -25,7 +25,7 @@ export const enMessages = {
       'Play classic retro games directly in your browser. No downloads required.',
   },
   deals: {
-    seoTitle: 'Steam Game Deals and Historical Low Prices | GGEMU',
+    seoTitle: 'Steam Game Deals and Historical Low Prices | RetroPlay',
     title: 'Popular Game Deals',
     description:
       'Browse featured Steam game deals with current prices, discount percentages, and historical lows.',
@@ -43,7 +43,7 @@ export const enMessages = {
     historicalLowNow: 'Current historical low',
     viewDetails: 'View game details',
     backToDeals: 'Back to game deals',
-    detailSeoTitle: '{name} Steam Deal, Current Price and Historical Low | GGEMU',
+    detailSeoTitle: '{name} Steam Deal, Current Price and Historical Low | RetroPlay',
     detailSeoDescription:
       '{name} is {price} on Steam with {discount}% off; historical low: {historicalLow}. See screenshots, publisher, platforms, and game details.',
     overview: 'Overview',
@@ -96,12 +96,12 @@ export const enMessages = {
   },
   homeSeo: {
     get title() {
-      return `${siteConfig.SITE_SLOGAN} | No Downloads Required`
+      return `${siteConfig.SITE_NAME} | ${siteConfig.SITE_SLOGAN} - No Downloads`
     },
     description:
       'Play classic retro games from GBA, NES, SNES, PS1, N64, Sega Genesis, Arcade and more directly in your browser. No downloads required.',
     keywords:
-      'retro games online, play GBA games online, NES games online, SNES games online, PS1 games online, N64 games online, Sega Genesis games, arcade games online, browser emulator games, no download games',
+      'RetroPlay, retro games online, play GBA games online, NES games online, SNES games online, PS1 games online, N64 games online, Sega Genesis games, arcade games online, browser emulator games, no download games',
   },
   detail: {
     home: 'Games',
