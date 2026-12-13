@@ -1,6 +1,6 @@
 const siteConfig = {
-  SITE_NAME: 'Retro Games',
-  SITE_SLOGAN: 'Play Retro Games Online',
+  SITE_NAME: 'RetroPlay',
+  SITE_SLOGAN: 'Play Classic Retro Games Online Free',
   SITE_THEMES: 'light,dark',// DaisyUI themes separated by commas. https://daisyui.com/docs/themes/
   SITE_TEMPLATE: 'default',// default, two-column, poki-like, features, sidenav
   SITE_EMAIL: 'your-email@example.com',
